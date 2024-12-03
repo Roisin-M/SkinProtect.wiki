@@ -1,11 +1,16 @@
 # We will log our progress here weekly
 ## November
-### week Fri 29th
+### week Fri 29th - Thurs 05th dec
 **Roisin**
+**RMPrototype1Draft**
 * Getting Started Page
 * Routing for Home, Settings and Summary
 * Header with camel buddy protecting our skin
 * Set up github repository and branches
+**RMUVComponent**
+* UvHome Component 
+* Fetch UV index and display
+* Different Text Color for the UV index depending on how high it it
 
 ### weekend 29/11-1/12
 **Petra**
