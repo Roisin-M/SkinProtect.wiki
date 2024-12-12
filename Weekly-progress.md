@@ -23,3 +23,8 @@
 * created the header component with back button to use on individual screens outside of routing
 
 ## December
+### Thursday 5th and Friday 6th December
+**Roisin**
+* manually set location option
+* edited margins to have the sizing of the components consistent
+
